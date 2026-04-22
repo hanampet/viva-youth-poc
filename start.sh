@@ -1,5 +1,5 @@
 #!/bin/bash
 cd "$(dirname "$0")"
-nohup npm run dev > /dev/null 2>&1 &
+setsid nohup npm run dev > /dev/null 2>&1 < /dev/null &
 echo $! > .pid
 echo "Started (PID: $!)"
